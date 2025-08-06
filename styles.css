@@ -1,0 +1,50 @@
+
+/* Fuente digital */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+body {
+  background: #dfdfe5;
+  color: #00ffe7;
+  font-family: 'Orbitron', sans-serif;
+}
+
+/* Fondo con gradiente dinámico */
+.reveal {
+  background: linear-gradient(135deg, #060606, #1141a7);
+  color: #00ffe7;
+}
+
+/* Diapositivas */
+.reveal .slides section {
+  text-shadow: 0 0 5px #00ffe7, 0 0 10px #00ffe7;
+}
+
+.reveal h1, .reveal h2, .reveal h3 {
+  color: #00ffe7;
+  text-shadow: 0 0 10px #00ffe7;
+}
+
+.reveal p, .reveal li {
+  color: #d0fefe;
+}
+
+/* Links */
+a {
+  color: #00ffe7;
+  text-decoration: underline;
+}
+
+/* Estilo de lista */
+ul, ol {
+  padding-left: 2em;
+}
+
+/* Animaciones suaves */
+.reveal .slides section {
+  transition: all 0.5s ease-in-out;
+}
+
+/* Navegación */
+.reveal .controls {
+  color: #00ffe7;
+}
